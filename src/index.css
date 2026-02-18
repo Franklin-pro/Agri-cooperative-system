@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Segoe UI", "Tahoma", "Geneva", "Verdana", sans-serif;
+  color: #1f2937;
+  background: radial-gradient(circle at top right, #d8f5e2 0%, #effbf3 45%, #f8fffb 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.leaflet-container {
+  height: 360px;
+  width: 100%;
+  border-radius: 1rem;
+  z-index: 0;
+}
